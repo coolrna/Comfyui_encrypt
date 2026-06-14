@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-workflow-encrypt"
+description = "Encrypt your ComfyUI workflow and share it with a key (v2.0 — compatible with ComfyUI Portable v0.3+)"
+version = "2.0.0"
+license = "LICENSE"
+dependencies = ["cryptography"]
+
+[project.urls]
+Repository = "https://github.com/jtydhr88/ComfyUI-Workflow-Encrypt"
+
+[tool.comfy]
+DisplayName = "ComfyUI-Workflow-Encrypt"
+Icon = ""
