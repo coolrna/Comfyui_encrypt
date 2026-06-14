@@ -9,7 +9,7 @@ Encrypt your ComfyUI workflow and share it with a key. Compatible with **ComfyUI
 1. Go to `ComfyUI/custom_nodes/`
 2. Clone this repo:
 ```bash
-git clone https://github.com/YOUR_USERNAME/ComfyUI-Workflow-Encrypt
+git clone https://github.com/coolrna/ComfyUI_Encrypt
 ```
 3. Restart ComfyUI — `cryptography` installs automatically.
 
